@@ -279,4 +279,4 @@ None known. Some limitations that come from the assignment's scope:
 
 ## Experience
 
-TODO: Describe your experience with the project (struggles, breakthroughs, etc.).
+I enjoyed this project. While I used AI to complete it, it was fun to use the packet analyzer it made and see it actually working by comparing it to Wireshark. I had heard about packet analyzers and Wireshark before, but never actually used one. It was really interesting to see real network traffic, like the corrupted TCP segment in frame 15 being dropped and then retransmitted in frame 18.
